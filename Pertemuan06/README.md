@@ -1,18 +1,47 @@
-# Tugas Praktikum Desain Web A Pertemuan 6 
+# Tugas Praktikum Desain Web A Pertemuan 6
 
-| Informasi Praktikan | Keterangan |
-| :--- | :--- |
-| **Nama** | Haikal Putra Pratama |
-| **NPM** | 4525210106 |
-| **Kelas** | A |
-| **Mata Kuliah** | Desain Web |
+| Informasi Praktikan | Keterangan           |
+| :------------------ | :------------------- |
+| **Nama**            | Haikal Putra Pratama |
+| **NPM**             | 4525210106           |
+| **Kelas**           | A                    |
+| **Mata Kuliah**     | Desain Web           |
 
-**Penjelasan Singkat :**
+## Studi Kasus & Permasalahan
+
+Pada tugas ini, saya merancang sebuah antarmuka pengguna berupa **Dashboard Akademik Mahasiswa** yang berfungsi untuk menyajikan berbagai informasi akademik dalam satu halaman. Dalam rancangan awal, ditemukan beberapa kekurangan, di antaranya menu _sidebar_ yang belum terhubung secara tepat dengan bagian konten, belum tersedianya navigasi langsung menuju setiap section menggunakan _anchor link_, serta penempatan informasi statistik yang masih kurang terorganisir dan menggunakan ruang halaman secara berlebihan. Selain itu, tampilan tombol aksi pada bagian tabel akademik juga perlu diseragamkan agar memiliki pola penggunaan yang konsisten.
+
+Untuk mengatasi kendala tersebut, dilakukan beberapa penyesuaian pada struktur dan tata letak antarmuka. Navigasi _sidebar_ diperbaiki agar setiap menu dapat mengarahkan pengguna ke bagian halaman yang sesuai dengan menerapkan navigasi internal dan efek _smooth scroll_. Panel statistik juga disusun kembali ke dalam satu wadah horizontal agar informasi penting dapat ditampilkan secara lebih ringkas dan teratur. Di samping itu, tombol aksi pada setiap bagian dashboard diselaraskan untuk menciptakan tampilan yang konsisten serta memudahkan mahasiswa dalam mengakses informasi akademik.
+
+## Penjelasan Singkat :
+
 Design system adalah kumpulan aturan visual yang dipakai berulang supaya tampilan konsisten. Isinya warna, tipografi, spacing, tombol, form, dan card. Semuanya saya simpan sebagai variabel CSS di bagian atas style.css, lalu didokumentasikan di design-system.html.
+
 > Penerapan ke dashboard:<br>
+>
 > - Struktur tidak diubah. Di HTML hanya ada dua perubahan: tombol “Isi KRS” ditambahkan dan teks alt foto diperbaiki.<br>
 > - Di CSS, nilai acak diganti token. Ukuran font seperti 13, 14, dan 17px kini mengikuti type scale. Padding dan margin mengikuti skala 4/8px, dan warna mengikuti palet.<br>
 > - Hasilnya lebih konsisten dan mudah dirawat. Mengubah warna utama cukup di satu tempat. Hierarki juga lebih jelas, misalnya jam jadwal berwarna primary, header tabel diberi latar, dan ada tombol primary untuk aksi utama.
+
+## Anotasi Fungsi Area Dashboard
+
+- **Sidebar (Navigasi Utama)**: Berfungsi sebagai menu navigasi utama yang berisi logo portal, identitas institusi, serta beberapa tautan untuk mengakses halaman Dashboard, Jadwal Kuliah, Informasi, dan Akademik. Navigasi menggunakan metode _anchor link_ agar pengguna dapat berpindah ke bagian halaman yang dituju.
+
+- **Topbar (Header Profil)**: Menampilkan informasi pengguna berupa salam pembuka, pesan selamat datang, foto profil mahasiswa, nama lengkap, serta keterangan peran pengguna dalam sistem.
+
+- **Stat-Container (Panel Statistik Utama)**: Merupakan satu area yang menggabungkan empat informasi statistik akademik mahasiswa dalam susunan horizontal, yaitu Indeks Prestasi Kumulatif (IPK), total SKS yang telah ditempuh, jumlah mata kuliah, dan status keaktifan mahasiswa.
+
+- **Jadwal Hari Ini (Section Perkuliahan)**: Menyediakan informasi mengenai jadwal perkuliahan yang berlangsung pada hari tersebut, termasuk nama kelas, waktu pelaksanaan, dan lokasi ruangan. Bagian ini juga dilengkapi tombol aksi `Lihat Semua` untuk mengakses informasi jadwal secara lengkap.
+
+- **Pengumuman (Section Informasi)**: Berfungsi sebagai area penyampaian pemberitahuan dan informasi akademik kepada mahasiswa. Setiap pengumuman dilengkapi _badge_ sebagai penanda kategori informasi, seperti `Penting` dan `Informasi`, sehingga pengguna dapat membedakan tingkat prioritas pemberitahuan.
+
+- **Mata Kuliah Semester Ini (Section Akademik)**: Menampilkan data mata kuliah yang sedang diikuti mahasiswa dalam bentuk tabel responsif. Informasi yang disajikan mencakup nama mata kuliah, jumlah SKS, dosen pengampu, serta status mata kuliah. Tersedia pula tombol `Lihat Semua` untuk melihat daftar mata kuliah secara lebih lengkap.
+
+## Desain System
+
+<img width="2172" height="1614" alt="desainsistem" src="https://github.com/user-attachments/assets/679e56c3-e9f1-405b-92b0-3dcc18af3164" />
+
+## Tampilan Output
 
 **Before (Desktop):**<br>
 <img width="957" height="500" alt="image" src="https://github.com/user-attachments/assets/3aa6314a-094e-4caa-8729-0d6bebb2961f" />

@@ -17,11 +17,19 @@ Sebuah sekolah membutuhkan halaman profil statis yang mampu menyajikan identitas
 
 <h1>Ketentuan Tugas</h1>
 
+<<<<<<< HEAD
 | Ketentuan | Implementasi |
 |---|---|
 | Minimal 2 gambar ber-alt | `<img>` pada bagian *Profil* dan *Why us?* masing-masing dengan atribut `alt` deskriptif. |
 | Minimal 4 link | Anchor internal (`#profil`, `#why-us`, `#pendaftaran`, `#kontak`), eksternal (Instagram dengan `target="_blank"`), dan `mailto:`. |
 | Ketiga tipe list | `<ul>` untuk program, `<ol>` untuk alur pendaftaran, dan `<dl>` untuk identitas. |
+=======
+| Ketentuan                | Implementasi                                                                                                                      |
+| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| Minimal 2 gambar ber-alt | `<img>` pada bagian _Profil_ dan _Why us?_ masing-masing dengan atribut `alt` deskriptif.                                         |
+| Minimal 4 link           | Anchor internal (`#profil`, `#why-us`, `#pendaftaran`, `#kontak`), eksternal (Instagram dengan `target="_blank"`), dan `mailto:`. |
+| Ketiga tipe list         | `<ul>` untuk program, `<ol>` untuk alur pendaftaran, dan `<dl>` untuk identitas.                                                  |
+>>>>>>> 73686e2 (update)
 
 <h1>Tampilan Output</h1>
 
