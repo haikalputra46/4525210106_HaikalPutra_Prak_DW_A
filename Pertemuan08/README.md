@@ -79,5 +79,3 @@ Validasi dilakukan di sisi client menggunakan atribut bawaan HTML5:
 - **Masalah 3:** Nilai radio `Metode Konsultasi` tidak cocok dengan labelnya (`onsite` untuk Offline, `hybrid` untuk Online, `remote` untuk Hybrid).<br>
   **Solusi:** Mengubah nilainya menjadi `offline`, `online`, dan `hybrid` agar data yang diterima server sesuai pilihan pengguna.
 
-
-> Pengiriman data ke server memerlukan backend yang menangani endpoint pada atribut `action` form.
