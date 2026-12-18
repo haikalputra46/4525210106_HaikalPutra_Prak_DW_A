@@ -41,6 +41,30 @@ Design system adalah kumpulan aturan visual yang dipakai berulang supaya tampila
 
 <img width="2172" height="1614" alt="desainsistem" src="https://github.com/user-attachments/assets/679e56c3-e9f1-405b-92b0-3dcc18af3164" />
 
+## Ringkasan Perubahan, Masalah, dan Solusi
+
+Dalam proses pengembangan antarmuka dashboard ini, terjadi beberapa iterasi perbaikan untuk meningkatkan *User Experience* (UX) dan kerapian visual:
+
+### 1. Penyesuaian Navigasi Sidebar dan Aksesibilitas Halaman
+
+- **Masalah:** Menu navigasi sidebar sebelumnya berisi item yang kurang relevan (seperti KRS, Hasil Studi, Keuangan, Pengaturan) yang belum tersedia pada struktur halaman tunggal, serta link `href="#"` yang tidak berfungsi.
+- **Solusi:** Menu sidebar disesuaikan menjadi 4 bagian utama yang ada pada halaman (`#dashboard`, `#jadwal`, `#informasi`, `#akademik`). Properti `scroll-behavior: smooth` ditambahkan pada CSS untuk memberikan efek navigasi antar-bagian yang halus saat menu diklik.
+
+### 2. Konsistensi Fitur Aksi pada Panel Utama
+
+- **Masalah:** Panel "Jadwal Hari Ini" memiliki tombol `Lihat Semua`, sementara panel "Akademik (Mata Kuliah)" tidak memilikinya sehingga tampak tidak konsisten.
+- **Solusi:** Menambahkan tombol `Lihat Semua` (`.btn-outline`) pada header panel Akademik agar memiliki hierarki tata letak dan fungsionalitas visual yang sejajar.
+
+### 3. Restrukturisasi Grid Statistik Utama
+
+- **Masalah:** Kartu statistik awal mulanya terpisah menjadi 4 kotak kecil terpisah. Ketika dikelompokkan ke dalam satu wadah panel, layout sempat menumpuk secara vertikal dan tidak sejajar.
+- **Solusi:** Mengubah elemen `.stat-container` menjadi layout CSS Grid 4 kolom horizontal (`grid-template-columns: repeat(4, 1fr)`) di dalam satu kartu panel utuh, disertai pemberian jarak (`margin-bottom`) yang presisi terhadap panel di bawahnya.
+
+### 4. Kerapian Penataan dan Responsivitas
+
+- **Masalah:** Pengaturan tampilan pada layar kecil (*mobile/tablet*) berisiko merusak struktur kolom statistik.
+- **Solusi:** Menerapkan *media queries* responsif yang mengubah grid 4 kolom menjadi 2 kolom pada tablet (width < 1000px) dan 1 kolom bertumpuk (*stacking*) pada mobile (width < 700px).
+
 ## Tampilan Output
 
 **Before (Desktop):**<br>
