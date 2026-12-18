@@ -1,18 +1,19 @@
+
 <!doctype html>
 <html lang="id">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Form Lamaran Magang</title>
+    <title>Form Pemesanan Jasa Pembuatan Website</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
     <main class="container">
       <section class="form-card">
         <header class="form-header">
-          <span class="label-top"> PROGRAM KURSUS </span>
-          <h1>Form Pendaftaran Kursus / Sekolah Saham</h1>
-          <p>Isi data yang diperlukan dan unggah Sertifikasi dalam format PDF.</p>
+          <span class="label-top"> JASA PEMBUATAN WEBSITE </span>
+          <h1>Form Pemesanan Jasa Pembuatan Website</h1>
+          <p>Isi data yang diperlukan untuk memesan layanan pembuatan website.</p>
           <p class="required-info">* Wajib diisi</p>
         </header>
         <!--
@@ -33,7 +34,7 @@ dibutuhkan untuk pengiriman file.
               name="nama"
               minlength="3"
               maxlength="60"
-              placeholder="Contoh: Saipul Bahri"
+              placeholder="Contoh: Haikal Putra"
               required
             />
           </div>
@@ -44,7 +45,7 @@ dibutuhkan untuk pengiriman file.
               type="email"
               id="email"
               name="email"
-              placeholder="saipul@email.com"
+              placeholder="nama@email.com"
               required
             />
             <small> Gunakan alamat email yang masih aktif. </small>
@@ -66,17 +67,17 @@ dibutuhkan untuk pengiriman file.
           </div>
           <!-- Posisi -->
           <div class="form-group">
-            <label for="posisi"> Pilihan Kelas / Paket kursus * </label>
+            <label for="posisi"> Pilihan Paket Website * </label>
             <select id="posisi" name="posisi" required>
-              <option value="">-- Pilih Kelas --</option>
-              <option value="frontend">Kelas Dasar (Beginner) - Rp. 150.000</option>
-              <option value="backend">Kelas Intensif (Intermediate) - Rp. 300.000</option>
-              <option value="uiux">Kelas Privat (Monitoring 1-on-1) - Rp. 500.000</option>
+              <option value="">-- Pilih Paket Website --</option>
+              <option value="frontend">Website Personal / Portofolio - Rp. 500.000</option>
+              <option value="backend">Website Bisnis / Company Profile - Rp. 1.500.000</option>
+              <option value="uiux">Website Toko Online / E-Commerce - Rp. 3.000.000</option>
             </select>
           </div>
           <!-- Radio -->
           <fieldset>
-            <legend>Metode Pelaksanaan *</legend>
+            <legend>Metode Konsultasi *</legend>
             <div class="option">
               <input
                 type="radio"
@@ -94,7 +95,7 @@ dibutuhkan untuk pengiriman file.
                 name="sistem_kerja"
                 value="hybrid"
               />
-              <label for="hybrid"> Online (Zoom)</label>
+              <label for="hybrid"> Online (Zoom / Google Meet)</label>
             </div>
             <div class="option">
               <input
@@ -108,15 +109,15 @@ dibutuhkan untuk pengiriman file.
           </fieldset>
           <!-- Kemampuan -->
           <fieldset>
-            <legend>Kemampuan yang Dimiliki</legend>
-            <p class="instruction">Pilih kemampuan yang sesuai.</p>
+            <legend>Fitur Website yang Dibutuhkan</legend>
+            <p class="instruction">Pilih fitur yang sesuai dengan kebutuhan website Anda.</p>
             <div class="option">
               <input type="checkbox" id="html" name="keahlian[]" value="html" />
-              <label for="html"> Pengetahuan Dasar </label>
+              <label for="html"> Desain Responsif (Mobile Friendly) </label>
             </div>
             <div class="option">
               <input type="checkbox" id="css" name="keahlian[]" value="css" />
-              <label for="css"> Analisis Fundamental Sederhana</label>
+              <label for="css"> Sistem Login dan Registrasi Pengguna</label>
             </div>
             <div class="option">
               <input
@@ -125,7 +126,7 @@ dibutuhkan untuk pengiriman file.
                 name="keahlian[]"
                 value="javascript"
               />
-              <label for="javascript"> Analisis Teknikal Sederhana </label>
+              <label for="javascript"> Fitur Pemesanan dan Pembayaran Online </label>
             </div>
             <div class="option">
               <input
@@ -134,33 +135,33 @@ dibutuhkan untuk pengiriman file.
                 name="keahlian[]"
                 value="figma"
               />
-              <label for="figma"> Manajemen Resiko </label>
+              <label for="figma"> Dashboard Admin dan Manajemen Data </label>
             </div>
           </fieldset>
           <!-- Textarea -->
           <div class="form-group">
-            <label for="motivasi"> Motivasi Mengikuti Program Kelas * </label>
+            <label for="motivasi"> Deskripsi dan Kebutuhan Website * </label>
             <textarea
               id="motivasi"
               name="motivasi"
               rows="6"
               minlength="30"
               maxlength="500"
-              placeholder="Jelaskan alasan dan tujuan Anda mengikuti program kelas..."
+              placeholder="Jelaskan jenis website, tujuan pembuatan, dan fitur yang Anda inginkan..."
               required
             ></textarea>
             <small> Tuliskan antara 30-500 karakter. </small>
           </div>
           <!-- Upload Sertifikat -->
           <div class="form-group">
-            <label for="portofolio"> Sertifikat Pelatihan (Jika ada) </label>
+            <label for="portofolio"> Referensi Desain Website (Jika ada) </label>
             <input
               type="file"
               id="portofolio"
               name="portofolio"
               accept=".pdf,.jpg,.jpeg,.png"
             />
-            <small> Opsional. Dapat berupa PDF atau gambar. </small>
+            <small> Opsional. Unggah referensi desain dalam format PDF atau gambar. </small>
           </div>
           <!-- Persetujuan -->
           <div class="agreement">
@@ -172,12 +173,12 @@ dibutuhkan untuk pengiriman file.
               required
             />
             <label for="persetujuan">
-              Saya menyetujui penggunaan data ini untuk mengikuti program kelas. *
+              Saya menyetujui penggunaan data ini untuk keperluan pemesanan jasa pembuatan website. *
             </label>
           </div>
           <!-- Tombol -->
           <div class="button-group">
-            <button type="submit" class="btn btn-primary">Kirim Lamaran</button>
+            <button type="submit" class="btn btn-primary">Kirim Pesanan</button>
             <button type="reset" class="btn btn-secondary">
               Bersihkan Form
             </button>
